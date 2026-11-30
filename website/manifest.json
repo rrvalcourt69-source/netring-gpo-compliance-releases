@@ -1,0 +1,182 @@
+{
+    "product":  "Netring GPO Compliance",
+    "formerly":  "GPO Analyzer",
+    "company":  "NetRing Tech Services, LLC",
+    "contact":  "info@netring.net",
+    "version":  "0.11.0",
+    "updated":  "2026-11-30",
+    "notes":  "Git holds only the latest version. File names are fixed; files are overwritten on each update.",
+    "downloads":  [
+                      {
+                          "path":  "downloads/Netring-GPO-Compliance-User-Guide.docx",
+                          "title":  "Netring GPO Compliance User Guide",
+                          "type":  "Word document",
+                          "sha256":  "5a84d1f24152eeebdf756fdaabf3c58eb15bc958e4ce21f391ff98c1cb6505ea"
+                      }
+                  ],
+    "screenshots":  [
+                        {
+                            "path":  "website/screenshots/baseline-gaps.png",
+                            "title":  "Baseline gaps",
+                            "caption":  "Met, missing and different settings for an OU against the chosen baseline.",
+                            "width":  1544,
+                            "height":  881,
+                            "sha256":  "639fd75aefd3e48dd37933e754e64047a1fc8aa540df13270229c41dfc70d31b"
+                        },
+                        {
+                            "path":  "website/screenshots/dark-mode.png",
+                            "title":  "GPO Review in dark mode",
+                            "caption":  "The whole program and its reports switch between light and dark.",
+                            "width":  1544,
+                            "height":  881,
+                            "sha256":  "c2989c71798962d9ae87115d156792a886722d38e6aa86818260c1c8059ca472"
+                        },
+                        {
+                            "path":  "website/screenshots/gpo-stack.png",
+                            "title":  "GPO stack and carry-over list",
+                            "caption":  "The GPOs that would apply at each landing OU and the settings that would be lost.",
+                            "width":  1544,
+                            "height":  881,
+                            "sha256":  "292d1ca5ad6424aee47ee613395ff3c3baae83819a4476ba25311ba1af1e3997"
+                        },
+                        {
+                            "path":  "website/screenshots/migration-map.png",
+                            "title":  "Migration map",
+                            "caption":  "Waves, origin and landing OUs, users and devices moving, baseline scores before and after.",
+                            "width":  1544,
+                            "height":  881,
+                            "sha256":  "aceb9bcbaaf9096f2856083d013ee2173aadc98d675a9e67eea29a1e5133268d"
+                        },
+                        {
+                            "path":  "website/screenshots/ou-detail.png",
+                            "title":  "Detail panel for a selected OU",
+                            "caption":  "Confirm or correct the tier; see the GPOs that reach the OU and its baseline score.",
+                            "width":  1544,
+                            "height":  881,
+                            "sha256":  "cc63515210ed2f1d6b6ee55344d26b595c4873dbe23245509767a7dbe66e91d3"
+                        },
+                        {
+                            "path":  "website/screenshots/plan-editor.png",
+                            "title":  "Migration plan editor",
+                            "caption":  "Choose a landing OU and wave for each origin OU.",
+                            "width":  1544,
+                            "height":  881,
+                            "sha256":  "4a82d9d6167026d70f37b6293690213424bb0bb280c4ae9ed2fd9f67d7ad4ae4"
+                        },
+                        {
+                            "path":  "website/screenshots/proposed-state.png",
+                            "title":  "Proposed state",
+                            "caption":  "What-if link changes with NEW and ENABLE tags. Active Directory is never changed.",
+                            "width":  1544,
+                            "height":  881,
+                            "sha256":  "54e2594727e4a71732c833881eee8a4af2d314f38b0f8be10e15df220bdd3b7f"
+                        },
+                        {
+                            "path":  "website/screenshots/review-tree.png",
+                            "title":  "GPO Review: the OU tree with tiers and GPO links",
+                            "caption":  "Each OU with its tier, GPO links, order and flags.",
+                            "width":  1544,
+                            "height":  881,
+                            "sha256":  "55ed1eb76757d4a939a7aabd8f2411910d7b24393a82cb4ee7827f0884036b80"
+                        },
+                        {
+                            "path":  "website/screenshots/self-assessment.png",
+                            "title":  "NIST SP 800-171 self-assessment",
+                            "caption":  "The 110 practices with Group Policy evidence, status, owner and notes, and the SPRS score range.",
+                            "width":  1544,
+                            "height":  881,
+                            "sha256":  "c61a6dcb050fd706fdb326534421005a23c9a0906c5d7660b400abb5b3143997"
+                        }
+                    ],
+    "sample_reports":  [
+                           {
+                               "path":  "website/samples/sample-baseline-compliance.pdf",
+                               "title":  "Sample report: Baseline compliance",
+                               "note":  "Fictional Northwind sample data",
+                               "sha256":  "983d3888e47895f3efacb5fd85587c20b27ccfbb6e365c66be21887b4b39e9ed"
+                           },
+                           {
+                               "path":  "website/samples/sample-control-compliance.pdf",
+                               "title":  "Sample report: Control compliance (NIST SP 800-171)",
+                               "note":  "Fictional Northwind sample data",
+                               "sha256":  "96a5642c04595192c0909258054373e0a1150f27c363adaa2add16880c91f477"
+                           },
+                           {
+                               "path":  "website/samples/sample-executive-summary.pdf",
+                               "title":  "Sample report: Executive summary",
+                               "note":  "Fictional Northwind sample data",
+                               "sha256":  "cb67f0c37246f310d3a2ff54796d840432fdb44b1ed1ca74be7b2780df6087ec"
+                           },
+                           {
+                               "path":  "website/samples/sample-gpo-inventory.pdf",
+                               "title":  "Sample report: GPO inventory and findings",
+                               "note":  "Fictional Northwind sample data",
+                               "sha256":  "34fdc4bceb0186a5326d3a2571986958ebb8e9496d04658b5140498024259cb2"
+                           },
+                           {
+                               "path":  "website/samples/sample-migration-plan.pdf",
+                               "title":  "Sample report: Migration plan",
+                               "note":  "Fictional Northwind sample data",
+                               "sha256":  "6d89f2f094d039c3b2757dd94a189eaaba80a944d2600a6e00d7b0bc5297b73b"
+                           },
+                           {
+                               "path":  "website/samples/sample-ou-tier-review.pdf",
+                               "title":  "Sample report: OU and tier review",
+                               "note":  "Fictional Northwind sample data",
+                               "sha256":  "48476c49cf287d79f92b7ac07cbe8305478390417f5c72119c6e6fae8a99fecb"
+                           },
+                           {
+                               "path":  "website/samples/sample-remediation-plan.pdf",
+                               "title":  "Sample report: Remediation plan",
+                               "note":  "Fictional Northwind sample data",
+                               "sha256":  "92355272d15eb59e41b642e71c08f1c69d81436e0a3142a344c88929cbf1afb5"
+                           },
+                           {
+                               "path":  "website/samples/sample-sprs-poam.pdf",
+                               "title":  "Sample report: SPRS score and POA\u0026M",
+                               "note":  "Fictional Northwind sample data",
+                               "sha256":  "32d12a6b435286e0544f70352b06b64476ce5388eb9f33f635046ece0efa6f34"
+                           }
+                       ],
+    "logos":  [
+                  {
+                      "path":  "website/logos/netring-gpo-compliance.ico",
+                      "description":  "Program icon (Windows .ico)",
+                      "sha256":  "b3c49bc69945eb65e368707d4d1a284e148ddc2fe5268e4d46308f44de2b5208"
+                  },
+                  {
+                      "path":  "website/logos/netring-icon-192.png",
+                      "description":  "NetRing circle N, 192 px, for favicons and cards",
+                      "sha256":  "c1ab9533e751635b4699be3793e52e537d1354eb11fc3b42ea6860568bcadf72"
+                  },
+                  {
+                      "path":  "website/logos/netring-logo-dark-640.png",
+                      "description":  "NetRing logo for dark backgrounds, 640 px",
+                      "sha256":  "dce2069c105663629a6a3280d908193080ba0314e7bc25e22da408d8c3b592fc"
+                  },
+                  {
+                      "path":  "website/logos/netring-logo-round.png",
+                      "description":  "NetRing logo on a white circle with navy N, as used on report covers",
+                      "sha256":  "5edede580f2d4eb4b94fbef60287ec7a1d863c4b774f4e190c0b3bb3a9f4deb0"
+                  }
+              ],
+    "pages":  [
+                  {
+                      "path":  "website/getting-started.txt",
+                      "title":  "Getting started",
+                      "note":  "Plain-text page content for the product page: what to install and how to set up the baselines.",
+                      "sha256":  "b07d453e0503652e1e741ad188709692e889014d8af719e5cff2afc5d06616e4"
+                  }
+              ],
+    "program_version":  "0.11.0",
+    "releases":  {
+                     "repository":  "rrvalcourt69-source/netring-gpo-compliance-releases",
+                     "program_tag":  "v0.11.0",
+                     "program_assets":  [
+                                            "GPOCompliance-0.11.0.msi",
+                                            "GPOCompliance-0.11.0-portable.zip",
+                                            "SHA256.txt"
+                                        ],
+                     "benchmarks_tag_prefix":  "benchmarks-"
+                 }
+}

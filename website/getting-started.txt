@@ -1,0 +1,33 @@
+Getting started with Netring GPO Compliance
+
+Netring GPO Compliance shows how Group Policy is built across your Active Directory, scores it against the DISA STIG and Microsoft security baselines, and tells you what to change. It reads an export of your Group Policy. It never changes Active Directory, and it sends nothing over the network.
+
+What you need
+1. The program: GPOCompliance-<version>.msi (installer) or the portable zip (no admin rights, unzip and run).
+2. The benchmark pack: GPO-Compliance-Benchmarks-<date>.zip. It holds the DISA STIG GPO package (Windows 10 and 11, Windows Server 2012 R2 to 2025, Defender, Firewall, Edge, Chrome, Firefox, Office, Adobe) and the Microsoft security baselines we tested (Windows 11 and 10, Windows Server 2016, 2022 and 2025, Microsoft 365 Apps, Edge).
+3. An export of the domain's Group Policy, made by a domain administrator with the collector script that comes with the program.
+
+Install and set up
+1. Download both files from the download page. Check the SHA-256 shown there:
+   Get-FileHash .\<file> -Algorithm SHA256
+2. Run the MSI. It installs to C:\Program Files\Netring GPO Compliance and needs administrator rights once. Both files are signed by Netring Tech Services, LLC. Silent install: msiexec /i GPOCompliance-<version>.msi /qn
+3. Start the program. It creates a GPO-Analysis folder in your user folder, with Benchmarks, Projects, Branding and Collector inside.
+4. Install the baselines. If the benchmark zip is in your Downloads folder the program offers to install it. Otherwise choose Setup, then Install benchmark pack, and pick the zip. Setup, then Check benchmarks, confirms what is installed. Newer packs replace older ones, and the old ones are kept in Benchmarks\_retired.
+
+Collect the data (a domain administrator, once per domain)
+1. Copy the Collector folder from GPO-Analysis to a domain controller or a computer that has the Group Policy and Active Directory management tools (RSAT).
+2. Right-click Run-Collector.cmd and choose Run as administrator. For one domain run: .\Collect-GpoData.ps1 -Domain corp.example.com
+3. Send back the GpoExport folder it writes. A zip is fine. Nothing is changed in Active Directory.
+The person doing the analysis needs no domain rights.
+
+Analyze and report
+1. Choose New project, then Import GPO data, from a folder or a zip file.
+2. Pick a domain in the list. The baselines are chosen for you by operating system.
+3. Review the OUs, the baseline gaps and the migration map.
+4. Choose Reports to save PDF reports: executive summary, baseline compliance, control compliance (NIST 800-171), SPRS score and POA&M, remediation plan, GPO inventory and findings, OU and tier review, migration plan.
+5. Setup, then Company name and logo for reports, puts your name and logo on the reports. Without a logo the reports carry the Netring header. Every report page also says "Created by Netring Tech Services LLC  ·  info@netring.net".
+
+Good to know
+- Windows 10, Windows 11 or Windows Server, 64-bit. No other software is needed.
+- The program is an aid for your assessment. It does not certify CMMC or NIST compliance. Group Policy shows evidence for only some of the 110 NIST SP 800-171 practices; a person must assess and sign off the rest.
+- Questions: info@netring.net
